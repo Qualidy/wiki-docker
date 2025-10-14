@@ -1,6 +1,6 @@
 ﻿# Einführung in Docker
 
-Um besser zu verstehen, was genau Docker ist, sollte man sich vorher mit physischen Servern und virtuellen Maschinen auseinandersetzen.
+Um besser zu verstehen, was genau Docker ist, sollte man sich vorher mit physischen Servern und virtuellen Maschinen auseinandersetzen. **ERGÄNZUNG**
 
 ## Physischer Server
 
