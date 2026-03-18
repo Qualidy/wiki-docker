@@ -6,7 +6,7 @@ Wenn man Container mit Docker ausführt, stellt sich irgendwann die Fragen:
 
 - Wie wird eigentlich festgelegt, welches Programm gestartet wird?
 
-Hier kommt das Konzept der Runtime ins Spiel – also der Ablaufumgebung, die bestimmt, was beim Start eines Containers ausgeführt wird. Runtimes bezeichnet also die Befehle, die beim Start eines Containers ausgeführt werden, um einen laufenden Prozess zu erzeigen wie z.B. einen Webserver, eine Datenbank oder eine Python Anwendung.
+Hier kommt das Konzept der Runtime ins Spiel – also der Ablaufumgebung, die bestimmt, was beim Start eines Containers ausgeführt wird. Runtimes bezeichnet also die Befehle, die beim Start eines Containers ausgeführt werden, um einen laufenden Prozess zu erzeugen wie z.B. einen Webserver, eine Datenbank oder eine Python Anwendung.
 <br>
 <br>
 Diese Runtime-Konfiguration wird in der Dockerfile festgelegt und kann durch Direktiven gesteuert werden. Eine Direktive in einer Dockerfile ist eine Anweisung, die Docker beim Bauen des Images mitteilt, was zu tun ist. Man kann sich das vorstellen wie eine Rezeptzeile in einer Kochanleitung:
@@ -151,7 +151,7 @@ Nun erscheint eine vollständige grafische Desktop-Oberfläche von Ubuntu:
 
 ![](../assets/docker_62.png)
 
-ie grafische Oberfläche läuft komplett im Container, und der Browser stellt nur die Benutzeroberfläche dar – ganz ohne zusätzliche Software auf dem Host. Die Anwendungsmöglichkeiten sind sehr vielfältig:
+Die grafische Oberfläche läuft komplett im Container, und der Browser stellt nur die Benutzeroberfläche dar – ganz ohne zusätzliche Software auf dem Host. Die Anwendungsmöglichkeiten sind sehr vielfältig:
 
 - Für Lernzwecke, um Ubuntu grafisch zu erkunden
 

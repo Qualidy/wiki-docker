@@ -50,7 +50,7 @@ docker run --rm -v mydata:/data python:3.12 python -c "f='/data/data.txt'; open(
 
 - Bei jedem neuen Containerlauf bleibt der Inhalt erhalten, weil das Volume persistent ist.
 
-- `mydata` ist der Name eines Docker-Volue
+- `mydata` ist der Name eines Docker-Volume
 
 - `/data` ist das Verzeichnis im Container, in das dieses Volume eingebunden wird
 
@@ -145,5 +145,5 @@ Betrachten wir folgende Grafik für das Verständnis:
 
 **4. tmpfs:**<br>
 
-- Wird oft als "temporärer Speicher" verwendet – ist aber nicht persistent. Daten bleiben nur im RAM und gehen beim Stopp verloren. Das ist eher für sensible, flüchtige Daten (z.B. Passwörter) oder Performance-Optimierung geeignet. Darauf sol lerstmal nicht näher eingegangen werden.
+- Wird oft als "temporärer Speicher" verwendet – ist aber nicht persistent. Daten bleiben nur im RAM und gehen beim Stopp verloren. Das ist eher für sensible, flüchtige Daten (z.B. Passwörter) oder Performance-Optimierung geeignet. Darauf soll erstmal nicht näher eingegangen werden.
 

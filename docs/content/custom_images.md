@@ -24,7 +24,7 @@ Außerdem installieren wir noch die Docker Extension, damit wir die Autovervolls
 
 ![](../assets/docker_77.png)
 
-Man erstellt in fast allen Fällen nicht von Null aus ein Dockerfile, sodnern baut auf anderen Docker-Images auf. Wir schreiben in die `dockerfile`:
+Man erstellt in fast allen Fällen nicht von Null aus ein Dockerfile, sondern baut auf anderen Docker-Images auf. Wir schreiben in die `dockerfile`:
 
 ```dockerfile
 FROM nginx

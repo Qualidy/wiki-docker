@@ -11,7 +11,7 @@ Ordner `.venv` erstellen:
 \MySite>python -m venv .venv
 ```
 
-Viruelle Entwicklungsumgebung aktivieren:
+Virtuelle Entwicklungsumgebung aktivieren:
 ```
 \MySite>.venv\Scripts\activate
 ```

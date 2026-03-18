@@ -31,7 +31,7 @@ Bekannte Ports sind z.B.
 
 ## 1. Beispiel am nginx-Webderver
 
-Nehmen wir an, man möchte eine einfache Webseite mit nginx im Container anzeigen lassen. Als erstes hollen wir uns das jeweilige Docker Image:
+Nehmen wir an, man möchte eine einfache Webseite mit nginx im Container anzeigen lassen. Als erstes holen wir uns das jeweilige Docker Image:
 
 ```
 docker pull nginx
