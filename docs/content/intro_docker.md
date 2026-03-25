@@ -4,7 +4,7 @@ Um besser zu verstehen, was genau Docker ist, sollte man sich vorher mit physisc
 
 ## Physischer Server
 
-Ein physikalischer Server ist im Grunde genommen ein großer, leistungsstarker Computer. Dieser computer hat eine eigene Hardware, die aus Komponenten wie Haupt-Prozessor (CPU), Arbeitsspeicher (RAM), Festplatten und Netzwerkschnittstellen besteht. Außerdem ist in fast allen Fällen ein Betriebssystem vorhanden, um das Zusammenspiel der Hardwarekomponenten mit der Software, durch eine "schöne" Oberfläche zu ermöglichen.
+Ein physikalischer Server ist im Grunde genommen ein großer, leistungsstarker Computer. Dieser Computer hat eine eigene Hardware, die aus Komponenten wie Haupt-Prozessor (CPU), Arbeitsspeicher (RAM), Festplatten und Netzwerkschnittstellen besteht. Außerdem ist in fast allen Fällen ein Betriebssystem vorhanden, um das Zusammenspiel der Hardwarekomponenten mit der Software, durch eine "schöne" Oberfläche zu ermöglichen.
 
 ![](../assets/docker_01.png)
 
@@ -29,7 +29,7 @@ Man kann die physischen Server auch in verschiedene Kategorien unterteilen wie z
 Traditionell wird diese Software auf physischen Servern entwickelt bzw. auch bereitgestellt. Der Ablauf könnte folgendermaßen aussehen:
 
 1. Entwickler arbeiten zunächst auf ihren lokalen Maschinen, um den Code zu schreiben und grundlegende Tests durchzuführen. Für komplexere Tests richteten sie Entwicklungsumgebungen auf physischen Servern ein, welche die Produktionsumgebung nachahmten.
-2. Nach der Entwicklung wurde die Software auf Testservern bereitgestellt, die ebenfalls physische Server waren. Hier wurden verschiedene Tests durchgeführt, wie z.B. Integrationstests und Systemtests, um sicherzustellen, dass sie Software korrekt funktionierte.
+2. Nach der Entwicklung wurde die Software auf Testservern bereitgestellt, die ebenfalls physische Server waren. Hier wurden verschiedene Tests durchgeführt, wie z.B. Integrationstests und Systemtests, um sicherzustellen, dass die Software korrekt funktionierte.
 3. Vor dem endgültigen Rollout (ausliefern der Software) wurde die Software auf Staging-Servern installiert. Diese physischen Server bildeten die Produktionsumgebung so genau wie möglich nach, um letzte Überprüfungen und Tests unter realistischen Bedingungen durchzuführen.
 4. Sobald die Software alle Tests bestanden hatte, wurde sie auf den Produktionsservern bereitgestellt. Diese physischen Server waren dafür verantwortlich, die Software für die Endbenutzer bereitzustellen und zu betreiben.
 5. Nach der Bereitstellung überwachten Entwickler und IT-Teams die Serverleistung, führten regelmäßige Wartungsarbeiten durch und rollten bei Bedarf Updates und Patches aus, um die Software aktuell und sicher zu halten.
@@ -40,7 +40,7 @@ Diese Prozesse sind jedoch sehr zeitaufwändig und erfordern eine sorgfältige P
 
 ## Virtuelle Maschinen (VMs)
 
-Nach dem die Grundlagen physischer Server und ihre Rolle in der traditionellen Softwareentwicklung verstanden wurde, werden wir uns einem moderneren Konzept wenden: Den virtuellen Maschinen.
+Nachdem die Grundlagen physischer Server und ihre Rolle in der traditionellen Softwareentwicklung verstanden wurde, werden wir uns einem moderneren Konzept zuwenden: Den virtuellen Maschinen.
 <br>
 <br>
 Virtuelle Maschinen haben die Art und Weise, wie wir Serverressourcen nutzen, revolutioniert und bieten viele Vorteile gegenüber physischen Servern. Eine virtuelle Maschine (VM) ist im Wesentlichen ein Software-Emulator, der wie ein eigenständiger Computer funktioniert. Ein Software-Emulator ist ein Programm, dass die Hardware eines Computers nachahmt und es ermöglicht, Software so auszuführen, als würde sie auf der tatsächlichen Hardware laufen.
@@ -49,7 +49,7 @@ Virtuelle Maschinen haben die Art und Weise, wie wir Serverressourcen nutzen, re
 
 **Zur Vorstellung eines Software-Emulators ein Beispiel:**
 
-Stellt euch vor, ihr habt ein altes Nintendo-Spiel, das ihr früher auf einer Nintendo-Konsole gespielt habt. Jetzt habt ihr keine Konsole mehr, sondern nur noch den Computer. Ihr möchtet das alte Spiel trotzdem spielen. Hier kommt der Emulator zum Einsatz. Ihr ladet euch ein Emulator-Programm auf den Computerherunter, das die Nintendo-Konsole nachahmt. Ihr ladet auch das Nintendo-Spiel auf den Computer. Anschließend startet ihr den Emulator und öffnet das Spiel darin. Der Emulator verhält sich wie eine Nintendo-Konsole. Euer Computer denkt, er wäre die Konsole, und das Spiel denkt, es würde auf der echten Nintendo-Konsole laufen. So könnt ihr das Nintendo-Spiel auf euerem Computer spielen, obwohl es eigentlich für die Konsole gedacht ist.
+Stellt euch vor, ihr habt ein altes Nintendo-Spiel, das ihr früher auf einer Nintendo-Konsole gespielt habt. Jetzt habt ihr keine Konsole mehr, sondern nur noch den Computer. Ihr möchtet das alte Spiel trotzdem spielen. Hier kommt der Emulator zum Einsatz. Ihr ladet euch ein Emulator-Programm auf den Computer herunter, das die Nintendo-Konsole nachahmt. Ihr ladet auch das Nintendo-Spiel auf den Computer. Anschließend startet ihr den Emulator und öffnet das Spiel darin. Der Emulator verhält sich wie eine Nintendo-Konsole. Euer Computer denkt, er wäre die Konsole, und das Spiel denkt, es würde auf der echten Nintendo-Konsole laufen. So könnt ihr das Nintendo-Spiel auf eurem Computer spielen, obwohl es eigentlich für die Konsole gedacht ist.
 
 ![](../assets/docker_04.png)
 
@@ -76,8 +76,8 @@ Durch die VMs hat man bei der Softwareentwicklung eine Menge von Vorteilen:
 
 1. **Flexibilität:** VMs ermöglichen es Entwicklern, schnell und einfach verschiedene Entwicklungsumgebungen einzurichten und zu nutzen. Jede VM kann ein eigenes Betriebssystem und eine eigene Konfiguration haben, was es einfach macht, verschiedene Softwareversionen und -stacks zu testen-
 2. **Isolation:** Jede VM ist isoliert von anderen VMs und der zugrundeliegenden Hardware. Das bedeutet, dass Änderungen oder Probleme in einer VM die anderen nicht beeinträchtigen. Dies erleichtert das Testen und die Entwicklung von Software in einer kontrollierten Umgebung.
-3. **Skalierbarkeit:** Unternehmen können ihre Serverressourcen effizienter nutzen, indem sie mehrere VMs auf weniger physischen Servern betreiben. Dies emöglicht es, schnell neue VM-Instanzen zu erstellen oder bestehende zu entfernen, je nach Bedarf.
-4. **Schnelle Bereitstellung:** VMs können schnell bereitgestellt werden, was den Entwicklungszyklus beschleunigt. Neue VMs können in wenigen Minuten einsatzbeareit sein, im Gegensatz zu physischen Servern, die möglicherweise Tage oder Wochen zur Bereitstellung benötigen.
+3. **Skalierbarkeit:** Unternehmen können ihre Serverressourcen effizienter nutzen, indem sie mehrere VMs auf weniger physischen Servern betreiben. Dies ermöglicht es, schnell neue VM-Instanzen zu erstellen oder bestehende zu entfernen, je nach Bedarf.
+4. **Schnelle Bereitstellung:** VMs können schnell bereitgestellt werden, was den Entwicklungszyklus beschleunigt. Neue VMs können in wenigen Minuten einsatzbereit sein, im Gegensatz zu physischen Servern, die möglicherweise Tage oder Wochen zur Bereitstellung benötigen.
 5. **Reproduzierbarkeit:** Da VMs als Images (Momentaufnahme eines kompleten Software-Systems) gespeichert werden können, ist es einfach, eine bestimmte Entwicklungsumgebung zu sichern, zu klonen oder wiederherzustellen. Dies erleichtert die Reproduktion von Fehlern und die Überprüfung von Software in verschiedenen Umgebungen.
 6. **Kosteneffizienz:** Durch die Konsolidierung (Zusammenführen) mehrerer VMs auf weniger Hardware können Unternehmen Kosten sparen, da weniger physische Server benötigt werden. Auch die Wartung und Verwaltung der Infrastruktur wird vereinfacht.
 
@@ -129,11 +129,11 @@ Mit Docker packt ihr das Programm und alles, was es braucht, in ein Container. D
 
 Stellt euch vor, drei Entwickler arbeiten an einer Webanwendung. Jeder von ihnen benutzt ein anderes Betriebssystem:
 
-1. Anna arbeitet auf einem Max.
+1. Anna arbeitet auf einem Mac.
 2. Ben nutzt Windows
-3. Calra verwendet Linux
+3. Clara verwendet Linux
 
-Die Entwickler müssen sicherstellen, dass die Webanwendung auf allen Betriebssystemen einwandfrei funktioniert, was oft zu Problemen führt, weil jede Plattform unterschiedliche Abhängigkeiten und Konfigurationen benötigt. Ohne Docker müsste jeder entwickler sicherstellen, dass alle notwendigen Programme und Bibliotheken auf seinem Betriebssystem korrekt installiert sind. Das kann zu Kompatibilitätsproblemen führen und viel Zeit kosten.
+Die Entwickler müssen sicherstellen, dass die Webanwendung auf allen Betriebssystemen einwandfrei funktioniert, was oft zu Problemen führt, weil jede Plattform unterschiedliche Abhängigkeiten und Konfigurationen benötigt. Ohne Docker müsste jeder Entwickler sicherstellen, dass alle notwendigen Programme und Bibliotheken auf seinem Betriebssystem korrekt installiert sind. Das kann zu Kompatibilitätsproblemen führen und viel Zeit kosten.
 <br>
 <br>
 
@@ -147,7 +147,7 @@ Jetzt kommt Docker ins Spiel. Statt sich um die Installation und Konfiguration d
 
 - Einstellungen
 
-Egal ob Anna, Ben oder Clara, alle müssen nur Docker auf ihrem System installieren. Dann können sie den Container ausführen und die Anwendung läuft überall gleich, unabhängig davon, welches Betriebssystem sie benutzen. Der Container sorgt dafür, dass die Anwnedung in einer identischen Umgebung läuft, unabhängig davon, ob es ein Mac, Windows oder Linux ist.
+Egal ob Anna, Ben oder Clara, alle müssen nur Docker auf ihrem System installieren. Dann können sie den Container ausführen und die Anwendung läuft überall gleich, unabhängig davon, welches Betriebssystem sie benutzen. Der Container sorgt dafür, dass die Anwendung in einer identischen Umgebung läuft, unabhängig davon, ob es ein Mac, Windows oder Linux ist.
 <br>
 <br>
 Zusammengefasst: Mit Docker spielt es keine Rolle, welches Betriebssystem die Entwickler benutzen, weil der Container die gesamte notwendige Umgebung für die Anwendung mitbringt und überall gleich funktionieren. Daraus ergeben sich folgende Unterschiede für physische Server, VMs und Container:
